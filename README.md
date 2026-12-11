@@ -357,6 +357,6 @@ This project is open source and available under the [MIT License](LICENSE).
 
 Created by Jovan Tomovic - feel free to reach out!
 
-- GitHub: [@tomovicj](https://links.jovantomovic.com/github)
-- LinkedIn: [Jovan Tomovic](https://links.jovantomovic.com/linkedin)
+- GitHub: [@tomovicj](https://jovantomovic.com/links/github)
+- LinkedIn: [Jovan Tomovic](https://jovantomovic.com/links/linkedin)
 - Email: contact@jovantomovic.com
